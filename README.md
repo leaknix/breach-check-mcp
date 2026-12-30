@@ -32,7 +32,7 @@ What happened in the Canva breach?
 | Grok Bot | Connect apps > Add a custom connector > Remote HTTPS, name `LeakNix`, server URL `https://leaknix.com/mcp/grok` |
 | Claude | Settings > Connectors > Add custom connector, paste `https://leaknix.com/mcp/claude` |
 | ChatGPT | Settings > Apps and connectors > Create, paste `https://leaknix.com/mcp/chatgpt`, authentication: none |
-| Gemini CLI | `gemini extensions install https://github.com/leaknix/leaknix-mcp` |
+| Gemini CLI | `gemini extensions install https://github.com/leaknix/breach-check-mcp` |
 | Cursor | Install this plugin, or copy `mcp.json` from this repository to `~/.cursor/mcp.json` |
 | Claude Code | `claude mcp add --transport http leaknix https://leaknix.com/mcp` |
 | Codex | `codex mcp add leaknix --url https://leaknix.com/mcp` |
