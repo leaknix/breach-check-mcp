@@ -12,8 +12,8 @@ This repository holds only the connection settings for LeakNix, a hosted server.
 
 ## What it does
 
-- **Checks an email address.** You see which known data breaches include it and the kinds of data exposed in each.
-- **Describes a breach.** Name a company or service and you get what happened and what was exposed.
+- **Checks an email address.** You see how many known data breaches include it, their names, how many included a password, the kinds of data exposed and one leaked password with most characters hidden. One check searches several breach databases together, including ones that hold the leaked passwords themselves.
+- **Describes a breach.** Name a company or service and you get what was exposed, whether passwords were included and, for a large breach, how many accounts it covered.
 
 A company named in a breach is the one that was attacked. LeakNix reports what is publicly known about the incident.
 
@@ -57,8 +57,8 @@ After connecting, ask the first question above with your own address.
 
 | Tool | Input | Returns | Access |
 |---|---|---|---|
-| `check_email_breaches` | one email address that you typed in the conversation | whether the address appears in known data breaches, which ones, and the kinds of data exposed | read-only |
-| `get_breach_details` | a company or service name | what is publicly known about that breach and what was exposed | read-only |
+| `check_email_breaches` | one email address that you typed in the conversation | how many known breaches include the address, their names, how many included a password, the kinds of data exposed and at most one leaked password, masked | read-only |
+| `get_breach_details` | a company or service name | what that breach exposed, whether passwords were included and, for a large breach, how many accounts | read-only |
 
 Neither tool changes anything, sends a message or creates an account. An address that is not a valid email gets a plain message and no lookup runs.
 
@@ -68,7 +68,7 @@ The address you type is sent to LeakNix, used to run the check, and not stored. 
 
 ## After the check
 
-The check is free. When breaches are found, the answer ends with one link to leaknix.com, where the check can be continued. Nothing is sold in the chat.
+The check is free. When breaches are found, the answer ends with one link to leaknix.com, where the full check shows each leaked password in full. Nothing is sold in the chat. It never returns a password in full.
 
 ## If something does not work
 
