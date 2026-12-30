@@ -74,7 +74,7 @@ The check is free. When breaches are found, the answer ends with one link to lea
 
 - The assistant says the tool is unavailable: wait a minute and ask again.
 - The assistant does not use LeakNix: name it, for example "Use LeakNix to check sam@example.com".
-- Anything else: write to support@leaknix.com.
+- Anything else: write to info@leaknix.com.
 
 ## Disconnect
 
@@ -85,7 +85,7 @@ Remove LeakNix from the connectors or connected apps of your assistant. There is
 - Website: https://leaknix.com
 - Privacy: https://leaknix.com/privacy
 - Terms: https://leaknix.com/terms
-- Support: support@leaknix.com
+- Support: info@leaknix.com
 
 ## License
 
