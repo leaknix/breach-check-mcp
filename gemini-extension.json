@@ -1,0 +1,10 @@
+{
+  "name": "leaknix",
+  "version": "1.0.0",
+  "description": "Check if your email was in a data breach and see which known breaches include it. Read-only, no sign-in.",
+  "mcpServers": {
+    "leaknix": {
+      "httpUrl": "https://leaknix.com/mcp/gemini"
+    }
+  }
+}

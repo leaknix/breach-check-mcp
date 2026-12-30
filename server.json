@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.leaknix/breach-check",
+  "title": "LeakNix",
+  "description": "Check if your email was in a data breach. See which known breaches include it. No sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://leaknix.com",
+  "repository": {
+    "url": "https://github.com/leaknix/leaknix-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://leaknix.com/leaknix-connector-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://leaknix.com/mcp"
+    }
+  ]
+}
