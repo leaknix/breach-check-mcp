@@ -3,7 +3,7 @@
   "name": "com.leaknix/breach-check",
   "title": "LeakNix",
   "description": "See if your email was hacked or leaked in a data breach and which password leaked. No sign-in.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://leaknix.com",
   "repository": {
     "url": "https://github.com/leaknix/breach-check-mcp",
