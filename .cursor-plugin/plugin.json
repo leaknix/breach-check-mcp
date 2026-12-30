@@ -8,8 +8,8 @@
   "repository": "https://github.com/leaknix/breach-check-mcp",
   "license": "MIT",
   "keywords": [
-    "email", "email-check", "data-breach", "breach-check", "hacked", "leaked", "leak", "exposed", "compromised",
-    "password", "passwords", "privacy", "online-safety", "personal", "identity", "data-leak", "leaknix"
+    "email", "email-check", "data-breach", "breach-check", "password", "passwords", "leaked-password", "password-leak", "password-check", "hacked", "leaked", "leak", "exposed", "compromised",
+    "privacy", "online-safety", "personal", "identity", "data-leak", "leaknix"
   ],
   "logo": "assets/logo.png",
   "mcpServers": "mcp.json"
