@@ -2,7 +2,7 @@
 
 # LeakNix
 
-Check if your email was in a data breach, from the AI you already use: Grok Bot, Claude, ChatGPT, Gemini, Muse, Cursor or any assistant that takes an MCP server.
+Was your email hacked or leaked in a data breach? Ask the AI you already use: Grok Bot, Claude, ChatGPT, Gemini, Muse, Cursor or any assistant that takes an MCP server. You see how many breaches list your address, how many exposed a password, and one of your leaked passwords, masked.
 
 This repository holds only the connection settings for LeakNix, a hosted server. There is nothing to build or run.
 
@@ -12,7 +12,8 @@ This repository holds only the connection settings for LeakNix, a hosted server.
 
 ## What it does
 
-- **Checks an email address.** You see how many known data breaches include it, their names, how many included a password, the kinds of data exposed and one leaked password with most characters hidden. One check searches several breach databases together, including ones that hold the leaked passwords themselves.
+- **Shows if your email was hacked or leaked.** You see how many known data breaches list the address, their names, how many exposed a password, the kinds of data exposed (passwords, phone numbers, home addresses and more) and one leaked password with most characters hidden, with the breach it came from.
+- **Searches several breach databases at once.** One check covers them together, including ones that hold the leaked passwords themselves. That is why it can show a leaked password and not only a list of breach names.
 - **Describes a breach.** Name a company or service and you get what was exposed, whether passwords were included and, for a large breach, how many accounts it covered.
 
 A company named in a breach is the one that was attacked. LeakNix reports what is publicly known about the incident.
@@ -20,9 +21,9 @@ A company named in a breach is the one that was attacked. LeakNix reports what i
 ## Ask
 
 ```
-Was sam@example.com in any data breaches?
-Which of those included passwords?
-What happened in the Canva breach?
+Was sam@example.com hacked or leaked in a data breach?
+Did any of my passwords leak? Check sam@example.com.
+What was exposed in the Canva breach?
 ```
 
 ## Connect
@@ -68,7 +69,9 @@ The address you type is sent to LeakNix, used to run the check, and not stored. 
 
 ## After the check
 
-The check is free. When breaches are found, the answer ends with one link to leaknix.com, where the full check shows each leaked password in full. Nothing is sold in the chat. It never returns a password in full.
+The check is free. When breaches are found, the answer ends with one link to leaknix.com, where the full check shows each leaked password in full, a privacy score out of 100 and what to change first. Nothing is sold in the chat, and the chat answer never returns a password in full.
+
+More than 100,000 email checks have been run on leaknix.com. LeakNix is also an app for iPhone and Android.
 
 ## If something does not work
 

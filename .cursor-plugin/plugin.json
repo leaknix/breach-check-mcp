@@ -2,7 +2,7 @@
   "name": "leaknix",
   "displayName": "LeakNix",
   "version": "1.0.0",
-  "description": "Free email security check: see if your email was hacked or leaked in a data breach, how many breaches exposed a password, and which password to change first. Checks several breach databases at once, including ones that hold the leaked passwords. Read-only, no sign-in.",
+  "description": "Free email security check: see if your email was hacked or leaked in a data breach, how many breaches exposed a password, and one of your leaked passwords, masked. Checks several breach databases at once, including ones that hold the leaked passwords. Read-only, no sign-in.",
   "author": {
     "name": "LeakNix",
     "email": "info@leaknix.com"
@@ -32,8 +32,9 @@
     "data-leak",
     "leaknix",
     "security",
-    "dark-web",
-    "password-manager"
+    "email-security",
+    "account-security",
+    "dark-web"
   ],
   "logo": "assets/logo.png",
   "mcpServers": "mcp.json"
