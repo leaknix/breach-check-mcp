@@ -1,7 +1,7 @@
 {
   "name": "leaknix",
   "version": "1.0.0",
-  "description": "See if your email was hacked or leaked in a data breach, how many breaches exposed a password, and one leaked password, masked. Read-only, no sign-in.",
+  "description": "See if your email was hacked or leaked in a data breach, which known breaches list it, how many included a password and the kinds of data exposed. Never returns a password. Read-only, no sign-in. The detailed report on leaknix.com is paid.",
   "mcpServers": {
     "leaknix": {
       "httpUrl": "https://leaknix.com/mcp/gemini"

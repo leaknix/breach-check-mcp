@@ -2,7 +2,7 @@
 
 # LeakNix
 
-Was your email hacked or leaked in a data breach? Ask the AI you already use: Grok Bot, Claude, ChatGPT, Gemini, Muse, Cursor or any assistant that takes an MCP server. You see how many breaches list your address, how many exposed a password, and one of your leaked passwords, masked.
+Was your email hacked or leaked in a data breach? Ask the AI you already use: Grok Bot, Claude, ChatGPT, Gemini, Muse, Cursor or any assistant that takes an MCP server. You see how many known breaches list your address, their names, how many of them included a password and the kinds of data exposed. It never returns a password.
 
 This repository holds only the connection settings for LeakNix, a hosted server. There is nothing to build or run.
 
@@ -12,8 +12,8 @@ This repository holds only the connection settings for LeakNix, a hosted server.
 
 ## What it does
 
-- **Shows if your email was hacked or leaked.** You see how many known data breaches list the address, their names, how many exposed a password, the kinds of data exposed (passwords, phone numbers, home addresses and more) and one leaked password with most characters hidden, with the breach it came from.
-- **Searches several breach databases at once.** One check covers them together, including ones that hold the leaked passwords themselves. That is why it can show a leaked password and not only a list of breach names.
+- **Shows if your email was hacked or leaked.** You see how many known data breaches list the address, their names, how many of them included a password and the kinds of data exposed (passwords, phone numbers, home addresses and more). It gives totals and names, not which breach exposed what, and no dates.
+- **Searches several breach databases at once.** One check covers them together. Being listed means your email was leaked in a known data breach, not proof that your mailbox was hacked.
 - **Describes a breach.** Name a company or service and you get what was exposed, whether passwords were included and, for a large breach, how many accounts it covered.
 
 A company named in a breach is the one that was attacked. LeakNix reports what is publicly known about the incident.
@@ -22,7 +22,7 @@ A company named in a breach is the one that was attacked. LeakNix reports what i
 
 ```
 Was sam@example.com hacked or leaked in a data breach?
-Did any of my passwords leak? Check sam@example.com.
+How many breaches that list sam@example.com included a password?
 What was exposed in the Canva breach?
 ```
 
@@ -58,7 +58,7 @@ After connecting, ask the first question above with your own address.
 
 | Tool | Input | Returns | Access |
 |---|---|---|---|
-| `check_email_breaches` | one email address that you typed in the conversation | how many known breaches include the address, their names, how many included a password, the kinds of data exposed and at most one leaked password, masked | read-only |
+| `check_email_breaches` | one email address that you typed in the conversation | how many known breaches include the address, their names, how many included a password and the kinds of data exposed; never a password | read-only |
 | `get_breach_details` | a company or service name | what that breach exposed, whether passwords were included and, for a large breach, how many accounts | read-only |
 
 Neither tool changes anything, sends a message or creates an account. An address that is not a valid email gets a plain message and no lookup runs.
@@ -69,7 +69,7 @@ The address you type is sent to LeakNix, used to run the check, and not stored. 
 
 ## After the check
 
-The check is free. When breaches are found, the answer ends with one link to leaknix.com, where the full check shows each leaked password in full, a privacy score out of 100 and what to change first. Nothing is sold in the chat, and the chat answer never returns a password in full.
+The check in the chat costs nothing and never returns a password. When breaches are found, the answer ends with one link to leaknix.com. The detailed report there is paid: it shows what each breach exposed and what to change first. Nothing is sold in the chat. When no breaches are found, the answer points to the LeakNix app for iPhone and Android for monitoring new breaches.
 
 More than 100,000 email checks have been run on leaknix.com. LeakNix is also an app for iPhone and Android.
 

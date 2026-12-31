@@ -2,7 +2,7 @@
   "name": "leaknix",
   "displayName": "LeakNix",
   "version": "1.0.0",
-  "description": "Free email security check: see if your email was hacked or leaked in a data breach, how many breaches exposed a password, and one of your leaked passwords, masked. Checks several breach databases at once, including ones that hold the leaked passwords. Read-only, no sign-in.",
+  "description": "Data breach check for your email: see if your email was hacked or leaked, which known breaches list it, how many included a password and the kinds of data exposed. Checks several breach databases at once. Never returns a password. Read-only, no sign-in. The detailed report on leaknix.com is paid.",
   "author": {
     "name": "LeakNix",
     "email": "info@leaknix.com"

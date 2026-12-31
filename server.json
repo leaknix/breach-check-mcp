@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.leaknix/breach-check",
   "title": "LeakNix",
-  "description": "See if your email was hacked or leaked in a data breach and which password leaked. No sign-in.",
-  "version": "1.0.1",
+  "description": "Was my email hacked or leaked? Data breach check: breach names and kinds of data. No sign-in.",
+  "version": "1.0.2",
   "websiteUrl": "https://leaknix.com",
   "repository": {
     "url": "https://github.com/leaknix/breach-check-mcp",
